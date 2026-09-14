@@ -24,3 +24,6 @@
 
     # sensor timestamp enable
     sens_ts: true
+
+    # robot variant: compatibility retention
+    variant: "default" 
