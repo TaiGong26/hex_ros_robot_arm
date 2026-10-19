@@ -87,7 +87,7 @@ class ArmInterfaceBase(ABC):
 
     def set_joint_names(self, dofs: dict[str, int]):
         
-        self._arm_joint_names = [f"arm_joint_{i}" for i in range(1, dofs.get("arm", 6) + 1)]
+        self._arm_joint_names = [f"joint_{i}" for i in range(1, dofs.get("arm", 6) + 1)]
         self._grip_joint_names = [f"grip_joint_{i}" for i in range(1, dofs.get("grip", 0) + 1)]
 
     ####################

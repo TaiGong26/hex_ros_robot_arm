@@ -69,16 +69,16 @@ hex_ros_robot_arm/
 
 | 方向 | 话题 | 类型 | 说明 |
 |------|------|------|------|
-| 订阅 | `manip_ctrl` | `hex_ros_msgs/(msg/)HexRosRoboManipCtrlStamped` | 机械臂 + 夹爪控制指令 |
-| 发布 | `manip_state` | `hex_ros_msgs/(msg/)HexRosRoboManipStateStamped` | 机械臂 + 夹爪状态反馈 |
-| 发布 | `joint_states` | `sensor_msgs/(msg/)JointState` | 7 个关节（6 臂 + 1 夹爪） |
+| 订阅 | `manip_ctrl` | `hex_ros_msgs/msg/HexRosRoboManipCtrlStamped` | 机械臂 + 夹爪控制指令 |
+| 发布 | `manip_state` | `hex_ros_msgs/msg/HexRosRoboManipStateStamped` | 机械臂 + 夹爪状态反馈 |
+| 发布 | `joint_states` | `sensor_msgs/msg/JointState` | 7 个关节（6 臂 + 1 夹爪） |
 ### Hello Y6（只读机械臂 + 摇杆手柄 + RGB LED）
 
 | 方向 | 话题 | 类型 | 说明 |
 |------|------|------|------|
-| 发布 | `manip_state` | `hex_ros_msgs/(msg/)HexRosRoboManipStateStamped` | 机械臂状态反馈（夹爪为空） |
-| 发布 | `joint_states` | `sensor_msgs/(msg/)JointState` | 6 个臂关节（无夹爪） |
-| 发布 | `joy_state` | `hex_ros_msgs/(msg/)HexRosTeleopHandleStateStamped` | 摇杆手柄状态（axis_x/y、trigger、按钮 W/X/Y/Z） |
+| 发布 | `manip_state` | `hex_ros_msgs/msg/HexRosRoboManipStateStamped` | 机械臂状态反馈（夹爪为空） |
+| 发布 | `joint_states` | `sensor_msgs/msg/JointState` | 6 个臂关节（无夹爪） |
+| 发布 | `joy_state` | `hex_ros_msgs/msg/HexRosTeleopHandleStateStamped` | 摇杆手柄状态（axis_x/y、trigger、按钮 W/X/Y/Z） |
 | 订阅 | `color_cmd` | `std_msgs/(msg/)ColorRGBA` | RGB LED 颜色指令（float 0-1 → int 0-255） |
 
 > [消息类型描述](https://github.com/hexfellow/hex_ros_msgs#public-apis)
@@ -116,7 +116,7 @@ hex_ros_robot_arm/
 | `robot_host` | 192.168.1.100 | 机器人控制器 IP 地址 |
 | `robot_port` | 8439 | WebSocket 端口 |
 | `robot_frame_id` | `base_link` | 状态消息中的坐标系 |
-| `robot_grip_type` | `empty` | 夹爪类型：`gp80`、`gr100`或 `empty`（无夹爪） |
+| `robot_grip_type` | `empty` | 夹爪类型：`gp100`、`gp80`、`gr100` 或 `empty`（无夹爪） |
 | `state_buffer_size` | 200 | 驱动状态缓冲区大小 |
 | `sens_ts` | `true` | 是否使用传感器硬件时间戳 |
 

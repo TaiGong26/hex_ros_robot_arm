@@ -70,17 +70,17 @@ hex_ros_robot_arm/
 
 | Direction | Topic | Type | Description |
 |-----------|-------|------|-------------|
-| sub | `manip_ctrl` | `hex_ros_msgs/(msg/)HexRosRoboManipCtrlStamped` | Arm + gripper control command |
-| pub | `manip_state` | `hex_ros_msgs/(msg/)HexRosRoboManipStateStamped` | Arm + gripper state feedback |
-| pub | `joint_states` | `sensor_msgs/(msg/)JointState` | 7 joints (6 arm + 1 gripper) |
+| sub | `manip_ctrl` | `hex_ros_msgs/msg/HexRosRoboManipCtrlStamped` | Arm + gripper control command |
+| pub | `manip_state` | `hex_ros_msgs/msg/HexRosRoboManipStateStamped` | Arm + gripper state feedback |
+| pub | `joint_states` | `sensor_msgs/msg/JointState` | 7 joints (6 arm + 1 gripper) |
 
 ### Hello Y6 (read-only arm + joystick + RGB LED)
 
 | Direction | Topic | Type | Description |
 |-----------|-------|------|-------------|
-| pub | `manip_state` | `hex_ros_msgs/(msg/)HexRosRoboManipStateStamped` | Arm state feedback (gripper empty) |
-| pub | `joint_states` | `sensor_msgs/(msg/)JointState` | 6 arm joints (no gripper) |
-| pub | `joy_state` | `hex_ros_msgs/(msg/)HexRosTeleopHandleStateStamped` | Joystick handle state (axis_x/y, trigger, buttons W/X/Y/Z) |
+| pub | `manip_state` | `hex_ros_msgs/msg/HexRosRoboManipStateStamped` | Arm state feedback (gripper empty) |
+| pub | `joint_states` | `sensor_msgs/msg/JointState` | 6 arm joints (no gripper) |
+| pub | `joy_state` | `hex_ros_msgs/msg/HexRosTeleopHandleStateStamped` | Joystick handle state (axis_x/y, trigger, buttons W/X/Y/Z) |
 | sub | `color_cmd` | `std_msgs/(msg/)ColorRGBA` | RGB LED color command (float 0-1 → int 0-255) |
 
 > [Message Type Description](https://github.com/hexfellow/hex_ros_msgs#public-apis)
@@ -118,7 +118,7 @@ hex_ros_robot_arm/
 | `robot_host` | 192.168.1.100 | Robot controller IP address |
 | `robot_port` | 8439 | WebSocket port |
 | `robot_frame_id` | `base_link` | Frame ID in state message |
-| `robot_grip_type` | `empty` | Gripper type: `gp80`, `gr100`, or `empty` (no gripper) |
+| `robot_grip_type` | `empty` | Gripper type: `gp100`, `gp80`, `gr100`, or `empty` (no gripper) |
 | `state_buffer_size` | 200 | Driver state buffer size |
 | `sens_ts` | `true` | Use sensor hardware timestamps |
 
